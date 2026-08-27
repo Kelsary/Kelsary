@@ -5,12 +5,12 @@ einer Umschulung zum Fachinformatiker für Anwendungsentwicklung. Interesse
 an Games, PC-Technik und praktischen Anwendungen rund um den Desktop.
 
 ## Technologien
-Java  - Fortgeschrittene Grundlage & OOP
-Python   -Fortgeschrittene Grundlagen & OOP
-Dart  - (Flutter) Grundlagen
-HTML  - Grundlagen
-PHP  - Grundlagen
-SQL  - Fortgeschrittene Grundlagen
+- Java Fortgeschrittene Grundlage & OOP
+- Python Fortgeschrittene Grundlagen & OOP
+- Dart (Flutter) Grundlagen
+- HTML Grundlagen
+- PHP Grundlagen
+- SQL Fortgeschrittene Grundlagen
 
 ## Projekte
 
