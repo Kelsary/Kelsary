@@ -1,16 +1,21 @@
-## Hi there 👋
+# Vincent Seitz / Kelsary
 
-<!--
-**Kelsary/Kelsary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Softwareentwicklung mit Schwerpunkt auf Java und Python, aktuell im Rahmen
+einer Umschulung zum Fachinformatiker für Anwendungsentwicklung. Interesse
+an Games, PC-Technik und praktischen Anwendungen rund um den Desktop.
 
-Here are some ideas to get you started:
+## Technologien
+Java · Python · Dart (Flutter) · HTML · SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+
+**[Bose Internet Radio](https://github.com/Kelsary/BoseInternetRadio)** — Flutter
+Mobile App zur Ansteuerung einer Bose-SoundTouch-Box über FRITZ!Box und UPnP.
+Ersatz für die Internetradio-Funktion nach Abschaltung der Bose-Cloud.
+
+**[Blackjack](https://github.com/Kelsary/Blackjack-Project)** — Java
+Blackjack für die Kommandozeile. Übungsprojekt im Rahmen der Umschulung.
+
+**[Pokémon-Datenbank](https://github.com/Kelsary/PokemonUebungsDatenbank)** — SQL
+Relationales Datenbankmodell mit MySQL Workbench. Normalisierung,
+Primär-/Fremdschlüssel und Auflösung von n:m-Beziehungen.
